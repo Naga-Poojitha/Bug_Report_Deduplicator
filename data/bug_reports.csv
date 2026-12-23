@@ -1,0 +1,101 @@
+bug_id,module,reported_on,title,steps,reporter_severity
+BUG-001,Login,2026-01-01,Login page crashes after entering valid credentials,Open login page; enter valid username and password; click Sign in. Browser: Chrome. Test case 1.,Low
+BUG-002,Cart,2026-02-02,Password reset email is not received intermittently,Open Forgot Password; enter registered email; submit the request.,Medium
+BUG-003,Payments,2026-03-03,Cart quantity does not update on Chrome,Add an item to cart; change quantity; observe cart total.,High
+BUG-004,Search,2026-04-04,Payment fails but amount is deducted for some users,Add item to cart; proceed to payment; complete payment; check order status. Browser: Chrome. Test case 4.,Critical
+BUG-005,Profile,2026-05-05,Search results ignore selected filters after latest update,Open search; enter a query; select a filter; review results.,Low
+BUG-006,Notifications,2026-06-06,Profile picture upload gets stuck,Open profile settings; choose an image; click Upload.,Medium
+BUG-007,Checkout,2026-07-07,Notification badge remains unread intermittently,Open notifications; read all notifications; return to dashboard. Browser: Chrome. Test case 7.,High
+BUG-008,Orders,2026-08-08,Checkout button is disabled on Chrome,Add an available item to cart; open checkout; inspect the Continue button.,Critical
+BUG-009,Login,2026-09-09,Order history shows duplicate entries for some users,Complete an order; open Order History; inspect the order list.,Low
+BUG-010,Cart,2026-10-10,Session expires too early after latest update,Sign in; remain active; navigate between pages; observe session state. Browser: Chrome. Test case 10.,Medium
+BUG-011,Payments,2026-11-11,Application shows a blank page on refresh,Open a page directly; refresh the browser; observe the page.,High
+BUG-012,Search,2026-12-12,Validation message is missing for empty input intermittently,Open the form; leave a required field empty; submit.,Critical
+BUG-013,Profile,2026-01-13,Login page crashes after entering valid credentials on Chrome,Open login page; enter valid username and password; click Sign in. Browser: Chrome. Test case 13.,Low
+BUG-014,Notifications,2026-02-14,Password reset email is not received for some users,Open Forgot Password; enter registered email; submit the request.,Medium
+BUG-015,Checkout,2026-03-15,Cart quantity does not update after latest update,Add an item to cart; change quantity; observe cart total.,High
+BUG-016,Orders,2026-04-16,Payment fails but amount is deducted,Add item to cart; proceed to payment; complete payment; check order status. Browser: Chrome. Test case 16.,Critical
+BUG-017,Login,2026-05-17,Search results ignore selected filters intermittently,Open search; enter a query; select a filter; review results.,Low
+BUG-018,Cart,2026-06-18,Profile picture upload gets stuck on Chrome,Open profile settings; choose an image; click Upload.,Medium
+BUG-019,Payments,2026-07-19,Notification badge remains unread for some users,Open notifications; read all notifications; return to dashboard. Browser: Chrome. Test case 19.,High
+BUG-020,Search,2026-08-20,Checkout button is disabled after latest update,Add an available item to cart; open checkout; inspect the Continue button.,Critical
+BUG-021,Profile,2026-09-21,Order history shows duplicate entries,Complete an order; open Order History; inspect the order list.,Low
+BUG-022,Notifications,2026-10-22,Session expires too early intermittently,Sign in; remain active; navigate between pages; observe session state. Browser: Chrome. Test case 22.,Medium
+BUG-023,Checkout,2026-11-23,Application shows a blank page on refresh on Chrome,Open a page directly; refresh the browser; observe the page.,High
+BUG-024,Orders,2026-12-24,Validation message is missing for empty input for some users,Open the form; leave a required field empty; submit.,Critical
+BUG-025,Login,2026-01-25,Login page crashes after entering valid credentials after latest update,Open login page; enter valid username and password; click Sign in. Browser: Chrome. Test case 25.,Low
+BUG-026,Cart,2026-02-26,Password reset email is not received,Open Forgot Password; enter registered email; submit the request.,Medium
+BUG-027,Payments,2026-03-27,Cart quantity does not update intermittently,Add an item to cart; change quantity; observe cart total.,High
+BUG-028,Search,2026-04-01,Payment fails but amount is deducted on Chrome,Add item to cart; proceed to payment; complete payment; check order status. Browser: Chrome. Test case 28.,Critical
+BUG-029,Profile,2026-05-02,Search results ignore selected filters for some users,Open search; enter a query; select a filter; review results.,Low
+BUG-030,Notifications,2026-06-03,Profile picture upload gets stuck after latest update,Open profile settings; choose an image; click Upload.,Medium
+BUG-031,Checkout,2026-07-04,Notification badge remains unread,Open notifications; read all notifications; return to dashboard. Browser: Chrome. Test case 31.,High
+BUG-032,Orders,2026-08-05,Checkout button is disabled intermittently,Add an available item to cart; open checkout; inspect the Continue button.,Critical
+BUG-033,Login,2026-09-06,Order history shows duplicate entries on Chrome,Complete an order; open Order History; inspect the order list.,Low
+BUG-034,Cart,2026-10-07,Session expires too early for some users,Sign in; remain active; navigate between pages; observe session state. Browser: Chrome. Test case 34.,Medium
+BUG-035,Payments,2026-11-08,Application shows a blank page on refresh after latest update,Open a page directly; refresh the browser; observe the page.,High
+BUG-036,Search,2026-12-09,Validation message is missing for empty input,Open the form; leave a required field empty; submit.,Critical
+BUG-037,Profile,2026-01-10,Login page crashes after entering valid credentials intermittently,Open login page; enter valid username and password; click Sign in. Browser: Chrome. Test case 37.,Low
+BUG-038,Notifications,2026-02-11,Password reset email is not received on Chrome,Open Forgot Password; enter registered email; submit the request.,Medium
+BUG-039,Checkout,2026-03-12,Cart quantity does not update for some users,Add an item to cart; change quantity; observe cart total.,High
+BUG-040,Orders,2026-04-13,Payment fails but amount is deducted after latest update,Add item to cart; proceed to payment; complete payment; check order status. Browser: Chrome. Test case 40.,Critical
+BUG-041,Login,2026-05-14,Search results ignore selected filters,Open search; enter a query; select a filter; review results.,Low
+BUG-042,Cart,2026-06-15,Profile picture upload gets stuck intermittently,Open profile settings; choose an image; click Upload.,Medium
+BUG-043,Payments,2026-07-16,Notification badge remains unread on Chrome,Open notifications; read all notifications; return to dashboard. Browser: Chrome. Test case 43.,High
+BUG-044,Search,2026-08-17,Checkout button is disabled for some users,Add an available item to cart; open checkout; inspect the Continue button.,Critical
+BUG-045,Profile,2026-09-18,Order history shows duplicate entries after latest update,Complete an order; open Order History; inspect the order list.,Low
+BUG-046,Notifications,2026-10-19,Session expires too early,Sign in; remain active; navigate between pages; observe session state. Browser: Chrome. Test case 46.,Medium
+BUG-047,Checkout,2026-11-20,Application shows a blank page on refresh intermittently,Open a page directly; refresh the browser; observe the page.,High
+BUG-048,Orders,2026-12-21,Validation message is missing for empty input on Chrome,Open the form; leave a required field empty; submit.,Critical
+BUG-049,Login,2026-01-22,Login page crashes after entering valid credentials for some users,Open login page; enter valid username and password; click Sign in. Browser: Chrome. Test case 49.,Low
+BUG-050,Cart,2026-02-23,Password reset email is not received after latest update,Open Forgot Password; enter registered email; submit the request.,Medium
+BUG-051,Payments,2026-03-24,Cart quantity does not update,Add an item to cart; change quantity; observe cart total.,High
+BUG-052,Search,2026-04-25,Payment fails but amount is deducted intermittently,Add item to cart; proceed to payment; complete payment; check order status. Browser: Chrome. Test case 52.,Critical
+BUG-053,Profile,2026-05-26,Search results ignore selected filters on Chrome,Open search; enter a query; select a filter; review results.,Low
+BUG-054,Notifications,2026-06-27,Profile picture upload gets stuck for some users,Open profile settings; choose an image; click Upload.,Medium
+BUG-055,Checkout,2026-07-01,Notification badge remains unread after latest update,Open notifications; read all notifications; return to dashboard. Browser: Chrome. Test case 55.,High
+BUG-056,Orders,2026-08-02,Checkout button is disabled,Add an available item to cart; open checkout; inspect the Continue button.,Critical
+BUG-057,Login,2026-09-03,Order history shows duplicate entries intermittently,Complete an order; open Order History; inspect the order list.,Low
+BUG-058,Cart,2026-10-04,Session expires too early on Chrome,Sign in; remain active; navigate between pages; observe session state. Browser: Chrome. Test case 58.,Medium
+BUG-059,Payments,2026-11-05,Application shows a blank page on refresh for some users,Open a page directly; refresh the browser; observe the page.,High
+BUG-060,Search,2026-12-06,Validation message is missing for empty input after latest update,Open the form; leave a required field empty; submit.,Critical
+BUG-061,Profile,2026-01-07,Login page crashes after entering valid credentials,Open login page; enter valid username and password; click Sign in. Browser: Chrome. Test case 61.,Low
+BUG-062,Notifications,2026-02-08,Password reset email is not received intermittently,Open Forgot Password; enter registered email; submit the request.,Medium
+BUG-063,Checkout,2026-03-09,Cart quantity does not update on Chrome,Add an item to cart; change quantity; observe cart total.,High
+BUG-064,Orders,2026-04-10,Payment fails but amount is deducted for some users,Add item to cart; proceed to payment; complete payment; check order status. Browser: Chrome. Test case 64.,Critical
+BUG-065,Login,2026-05-11,Search results ignore selected filters after latest update,Open search; enter a query; select a filter; review results.,Low
+BUG-066,Cart,2026-06-12,Profile picture upload gets stuck,Open profile settings; choose an image; click Upload.,Medium
+BUG-067,Payments,2026-07-13,Notification badge remains unread intermittently,Open notifications; read all notifications; return to dashboard. Browser: Chrome. Test case 67.,High
+BUG-068,Search,2026-08-14,Checkout button is disabled on Chrome,Add an available item to cart; open checkout; inspect the Continue button.,Critical
+BUG-069,Profile,2026-09-15,Order history shows duplicate entries for some users,Complete an order; open Order History; inspect the order list.,Low
+BUG-070,Notifications,2026-10-16,Session expires too early after latest update,Sign in; remain active; navigate between pages; observe session state. Browser: Chrome. Test case 70.,Medium
+BUG-071,Checkout,2026-11-17,Application shows a blank page on refresh,Open a page directly; refresh the browser; observe the page.,High
+BUG-072,Orders,2026-12-18,Validation message is missing for empty input intermittently,Open the form; leave a required field empty; submit.,Critical
+BUG-073,Login,2026-01-19,Login page crashes after entering valid credentials on Chrome,Open login page; enter valid username and password; click Sign in. Browser: Chrome. Test case 73.,Low
+BUG-074,Cart,2026-02-20,Password reset email is not received for some users,Open Forgot Password; enter registered email; submit the request.,Medium
+BUG-075,Payments,2026-03-21,Cart quantity does not update after latest update,Add an item to cart; change quantity; observe cart total.,High
+BUG-076,Search,2026-04-22,Payment fails but amount is deducted,Add item to cart; proceed to payment; complete payment; check order status. Browser: Chrome. Test case 76.,Critical
+BUG-077,Profile,2026-05-23,Search results ignore selected filters intermittently,Open search; enter a query; select a filter; review results.,Low
+BUG-078,Notifications,2026-06-24,Profile picture upload gets stuck on Chrome,Open profile settings; choose an image; click Upload.,Medium
+BUG-079,Checkout,2026-07-25,Notification badge remains unread for some users,Open notifications; read all notifications; return to dashboard. Browser: Chrome. Test case 79.,High
+BUG-080,Orders,2026-08-26,Checkout button is disabled after latest update,Add an available item to cart; open checkout; inspect the Continue button.,Critical
+BUG-081,Login,2026-05-01,Login page fails after entering valid credentials,Open login page; enter valid username and password; click Sign in. Browser: Chrome. Test case 1. Reproduced again by another tester.,Medium
+BUG-082,Search,2026-06-02,Payment fails but amount is deducted for some users,Add item to cart; proceed to payment; complete payment; check order status. Browser: Chrome. Test case 4. Reproduced again by another tester.,High
+BUG-083,Checkout,2026-07-03,Notification badge remains unread intermittently,Open notifications; read all notifications; return to dashboard. Browser: Chrome. Test case 7. Reproduced again by another tester.,Critical
+BUG-084,Cart,2026-08-04,Session expires too early after latest update,Sign in; remain active; navigate between pages; observe session state. Browser: Chrome. Test case 10. Reproduced again by another tester.,Low
+BUG-085,Profile,2026-09-05,Login page fails after entering valid credentials on Chrome,Open login page; enter valid username and password; click Sign in. Browser: Chrome. Test case 13. Reproduced again by another tester.,Medium
+BUG-086,Orders,2026-10-06,Payment fails but amount is deducted,Add item to cart; proceed to payment; complete payment; check order status. Browser: Chrome. Test case 16. Reproduced again by another tester.,High
+BUG-087,Payments,2026-11-07,Notification badge remains unread for some users,Open notifications; read all notifications; return to dashboard. Browser: Chrome. Test case 19. Reproduced again by another tester.,Critical
+BUG-088,Notifications,2026-12-08,Session expires too early intermittently,Sign in; remain active; navigate between pages; observe session state. Browser: Chrome. Test case 22. Reproduced again by another tester.,Low
+BUG-089,Login,2026-01-09,Login page fails after entering valid credentials after latest update,Open login page; enter valid username and password; click Sign in. Browser: Chrome. Test case 25. Reproduced again by another tester.,Medium
+BUG-090,Search,2026-02-10,Payment fails but amount is deducted on Chrome,Add item to cart; proceed to payment; complete payment; check order status. Browser: Chrome. Test case 28. Reproduced again by another tester.,High
+BUG-091,Checkout,2026-03-11,Notification badge remains unread,Open notifications; read all notifications; return to dashboard. Browser: Chrome. Test case 31. Reproduced again by another tester.,Critical
+BUG-092,Cart,2026-04-12,Session expires too early for some users,Sign in; remain active; navigate between pages; observe session state. Browser: Chrome. Test case 34. Reproduced again by another tester.,Low
+BUG-093,Profile,2026-05-13,Login page fails after entering valid credentials intermittently,Open login page; enter valid username and password; click Sign in. Browser: Chrome. Test case 37. Reproduced again by another tester.,Medium
+BUG-094,Orders,2026-06-14,Payment fails but amount is deducted after latest update,Add item to cart; proceed to payment; complete payment; check order status. Browser: Chrome. Test case 40. Reproduced again by another tester.,High
+BUG-095,Payments,2026-07-15,Notification badge remains unread on Chrome,Open notifications; read all notifications; return to dashboard. Browser: Chrome. Test case 43. Reproduced again by another tester.,Critical
+BUG-096,Notifications,2026-08-16,Session expires too early,Sign in; remain active; navigate between pages; observe session state. Browser: Chrome. Test case 46. Reproduced again by another tester.,Low
+BUG-097,Login,2026-09-17,Login page fails after entering valid credentials for some users,Open login page; enter valid username and password; click Sign in. Browser: Chrome. Test case 49. Reproduced again by another tester.,Medium
+BUG-098,Search,2026-10-18,Payment fails but amount is deducted intermittently,Add item to cart; proceed to payment; complete payment; check order status. Browser: Chrome. Test case 52. Reproduced again by another tester.,High
+BUG-099,Checkout,2026-11-19,Notification badge remains unread after latest update,Open notifications; read all notifications; return to dashboard. Browser: Chrome. Test case 55. Reproduced again by another tester.,Critical
+BUG-100,Cart,2026-12-20,Session expires too early on Chrome,Sign in; remain active; navigate between pages; observe session state. Browser: Chrome. Test case 58. Reproduced again by another tester.,Low
